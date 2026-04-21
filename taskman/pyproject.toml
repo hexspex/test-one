@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taskman"
+version = "0.1.0"
+description = "A simple CLI task manager — great for practicing git!"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+taskman = "taskman.cli:run"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

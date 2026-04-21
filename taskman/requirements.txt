@@ -1,0 +1,4 @@
+# Runtime dependencies (none required — stdlib only)
+
+# Development dependencies
+pytest>=7.0
